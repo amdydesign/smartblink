@@ -8,7 +8,9 @@ A 3D-printed smart desk lamp that turns on when you sit down. Firmware for the *
 - **Home Assistant (optional):** auto-discovered over MQTT
 - **Works standalone:** no app, no account, no cloud
 
-3D model and assembly guide: MakerWorld (coming soon)
+- 3D model: MakerWorld (coming soon)
+- Assembly guide (PDF): [docs/SmartBlink-Assembly-Guide.pdf](docs/SmartBlink-Assembly-Guide.pdf)
+- Firmware: [latest release](https://github.com/amdydesign/smartblink/releases/latest) → `SmartBlink-full.bin`
 
 ## Hardware
 
@@ -22,7 +24,7 @@ Get the kit: https://ryzobee.kckb.me/robert90839
 
 ## Install
 
-Download `SmartBlink-full.bin` from [Releases](../../releases), then:
+Download `SmartBlink-full.bin` from the [latest release](https://github.com/amdydesign/smartblink/releases/latest), then:
 
 1. Connect the RootMaker with a USB-C data cable.
 2. In Chrome or Edge open https://espressif.github.io/esptool-js/ and click **Connect**.
