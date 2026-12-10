@@ -1,8 +1,8 @@
 # SmartBlink
 
-A 3D-printed smart desk lamp that turns on when you sit down. Firmware for the **RootMaker** (ESP32-S3) board and **Yoke** modules by RyzoBee.
+A 3D-printed smart desk lamp that turns on when you sit down. Firmware for the **RootMaker (ESP32-S3)** board and **Yoke** modules by RyzoBee.
 
-- **Presence radar:** fades on when you sit down, off 2 minutes after you leave
+- **Presence radar:** fades on when you sit down, off 2 minutes after you leave. In Smart Blink, the detection range is set to about 2 m and can be adjusted
 - **Touch:** tap for on/off, slide for brightness, hold to go from warm to cool white
 - **Knock:** 2× on/off, 3× next colour, 5× radar on/off
 - **Home Assistant (optional):** auto-discovered over MQTT
@@ -16,9 +16,9 @@ A 3D-printed smart desk lamp that turns on when you sit down. Firmware for the *
 
 | Module | RootMaker port |
 | --- | --- |
-| LED chain: RGBW → TRGBW → RGBW (OUT → IN) | Port 1 |
-| Radar RAD60 | Port 2 |
-| Touch4 | Port 3 |
+| LED chain: Yoke-RGBW → Yoke-TRGBW → Yoke-RGBW (OUT → IN) | Port 1 |
+| Yoke-RAD60 radar | Port 2 |
+| Yoke-TOUCH4 | Port 3 |
 
 Get the kit: https://ryzobee.kckb.me/robert90839
 
